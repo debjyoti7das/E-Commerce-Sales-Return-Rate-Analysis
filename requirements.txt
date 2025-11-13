@@ -1,0 +1,6 @@
+pyspark
+pandas
+faker
+matplotlib
+seaborn
+numpy
